@@ -168,3 +168,64 @@ const editFile = `${SITE.repo}/blob/main/src/content/editions/${entry.id}.md`;
   .prose :global(.signal-metrics-exact dd) { font-size: clamp(1.15rem, 4.5vw, 2.5rem); }
   .prose :global(.signal-visual summary) { cursor: pointer; color: #c4a5ff; font-size: 0.85rem; }
 </style>
+
+<style is:global>
+  .prose .network-pulse {
+    margin-top: 3rem;
+    scroll-margin-top: 5rem;
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 1px solid #453768;
+    border-radius: 20px;
+    background: radial-gradient(ellipse at 0 0, #291b4a, transparent 55%), #0d0e19;
+    color: #d5d5e5;
+  }
+  .network-pulse header, .network-pulse footer, .network-pulse .pulse-sponsor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .65rem;
+    flex-wrap: wrap;
+    font-size: .82rem;
+    color: #bcbccd;
+  }
+  .network-pulse header span, .network-pulse .pulse-label {
+    font: 600 .72rem/1.5 var(--font-mono);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #c8abff;
+  }
+  .prose .network-pulse .pulse-sponsor { text-decoration: none; }
+  .network-pulse .pulse-sponsor::after {
+    content: '';
+    width: 110px;
+    height: 28px;
+    background: url('../../components/odatano-logo.svg') center / contain no-repeat;
+  }
+  .prose .network-pulse h2 {
+    margin: 1.25rem 0 .75rem;
+    padding: 0;
+    border: 0;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    letter-spacing: -.035em;
+    color: white;
+  }
+  .network-pulse .pulse-label { margin-top: 1.75rem; }
+  .network-pulse dl {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 1px;
+    background: #343049;
+    border: 1px solid #343049;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: .65rem 0 1.25rem;
+  }
+  .network-pulse dl div { display: flex; flex-direction: column; padding: clamp(.6rem, 2.5vw, 1.2rem); background: #151525; }
+  .network-pulse dt { font-size: .85rem; color: #c1c1d5; line-height: 1.4; }
+  .network-pulse dd { order: -1; font-size: clamp(1.02rem, 4.6vw, 2.15rem); font-weight: 650; letter-spacing: -.035em; margin: 0 0 .25rem; line-height: 1.2; color: white; font-variant-numeric: tabular-nums; }
+  .network-pulse figure { margin: 0 0 1.4rem; font-size: .93rem; }
+  .network-pulse figcaption strong { color: #64e8dc; font-size: 1.2rem; }
+  .network-pulse .pulse-meter { height: 8px; margin-top: .6rem; background: #343049; border-radius: 6px; }
+  .network-pulse .pulse-meter span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#a374ff,#64e8dc); }
+  .network-pulse footer { border-top: 1px solid #343049; padding-top: 1rem; line-height: 1.55; }
+</style>
