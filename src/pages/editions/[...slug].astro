@@ -17,7 +17,7 @@ const dateStr = formatDate(d.date);
 const editFile = `${SITE.repo}/blob/main/src/content/editions/${entry.id}.md`;
 ---
 
-<Base title={d.title} description={d.summary} image={d.cover ? withBase(d.cover) : undefined}>
+<Base title={d.title} description={d.summary} image={d.cover}>
   <article class="edition">
     <a class="edition__back" href={withBase('editions')}>← All editions</a>
 
